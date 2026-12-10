@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Voxel Portrait 3D — Interactive Character</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="webgl-canvas"></canvas>
+      <div id="ui-overlay" class="ui-overlay">
+        <header class="ui-header">
+          <div class="ui-badge">VOXEL PORTRAIT · REAL-TIME 3D</div>
+          <h1 class="ui-title">Cyan-Lock Character</h1>
+        </header>
+
+        <div class="ui-bottom-dock">
+          <div id="tracking-indicator" class="tracking-indicator" aria-live="polite">
+            <span class="dot"></span>
+            <span id="hint-text">Tahan klik kiri untuk membuat mata mengikuti kursor</span>
+          </div>
+
+          <div class="ui-controls" role="toolbar" aria-label="Efek dan Kamera">
+            <button type="button" class="ui-btn is-active" data-toggle="particles" title="Toggle Partikel">
+              Partikel
+            </button>
+            <button type="button" class="ui-btn is-active" data-toggle="bloom" title="Toggle Bloom">
+              Bloom
+            </button>
+            <button type="button" class="ui-btn is-active" data-toggle="parallax" title="Toggle Parallax">
+              Parallax
+            </button>
+            <button type="button" class="ui-btn" data-toggle="sound" title="Toggle Suara">
+              Suara: Off
+            </button>
+            <button type="button" class="ui-btn ui-btn-accent" id="btn-reset-camera" title="Reset Kamera">
+              Reset Kamera
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
